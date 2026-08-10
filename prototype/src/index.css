@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #0F221D;
+  --color-pine: #1B4D42;
+  --color-court: #2F6BFF;
+  --color-lane: #FFC53D;
+  --color-flag: #C8422F;
+  --color-chalk: #F4F6F3;
+  --color-paper: #FFFFFF;
+  --color-slate: #6B7A76;
+
+  --font-archivo: 'Archivo', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+
+  --radius-card: 12px;
+  --radius-btn: 10px;
+}
+
+:root {
+  --ink: #0F221D;
+  --pine: #1B4D42;
+  --court: #2F6BFF;
+  --lane: #FFC53D;
+  --flag: #C8422F;
+  --chalk: #F4F6F3;
+  --paper: #FFFFFF;
+  --slate: #6B7A76;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--chalk);
+  color: var(--ink);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-archivo {
+  font-family: 'Archivo', sans-serif;
+}
+
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(107, 122, 118, 0.3);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(107, 122, 118, 0.6);
+}
+
+/* Focus ring */
+*:focus-visible {
+  outline: 2px solid var(--court);
+  outline-offset: 2px;
+}
+
+/* Stronger focus for interactive elements (overrides inline outline:none) */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--court) !important;
+  outline-offset: 2px !important;
+}
+
+/* Scanner countdown animation */
+@keyframes scanner-countdown {
+  from { width: 100%; }
+  to { width: 0%; }
+}
+
+/* Card shadow */
+.card-shadow {
+  box-shadow: 0 1px 4px rgba(15, 34, 29, 0.08), 0 0 0 1px rgba(107, 122, 118, 0.12);
+}
+
+/* Emeris wordmark rule */
+.emeris-rule {
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 2px;
+}
